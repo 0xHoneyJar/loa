@@ -108,6 +108,18 @@ relative tool-input paths. Git and the hook files must exist in the current
 worktree; an out-of-repository cwd or a missing/sparse hook installation remains
 an environment prerequisite.
 
+When that prerequisite is not met the command exits 127, and Claude Code treats
+a hook that cannot start as a non-blocking error: the tool call runs unguarded.
+The two floor-hosting registrations (`safety/block-destructive-bash.sh` on Bash,
+`safety/adversarial-review-gate.sh` on Write|Edit|MultiEdit|NotebookEdit) set
+`"onFailure": "block"` (Claude Code 2.1.295 or later), so there the call is
+blocked and Claude sees `hook error: [...] failed; blocking because onFailure is
+"block"`. A hook timeout blocks too. Parse failures still fail open (#1180):
+`hook-guard.sh` exits 0 on them, which Claude Code does not count as a failure.
+Every other registration keeps Claude Code's default. Recovery: return the
+session to the repository root (`/cd`), or for a worktree of a submodule
+install, copy `.claude/hooks/` into it. `tests/unit/floor-hooks-fail-closed.bats`.
+
 ## Structural limits (#1047)
 
 The executable tests in `tests/unit/test_hook_limit_assessments.py` write only
