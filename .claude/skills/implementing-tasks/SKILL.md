@@ -140,13 +140,13 @@ Log each significant step to `grimoires/loa/a2a/trajectory/{agent}-{date}.jsonl`
 
 <kernel_framework>
 ## Constraints
-<!-- @constraint-generated: start implementing_tasks_constraints | hash:56b77a38f8893cf7 -->
+<!-- @constraint-generated: start implementing_tasks_constraints | hash:39d2cf9fd5086a24 -->
 <!-- DO NOT EDIT — generated from .claude/data/constraints.json -->
 1. DO NOT start new work without checking for audit feedback FIRST (highest priority)
 2. DO NOT start new work without checking for engineer feedback SECOND
 3. MAY allocate time within a sprint for Vision Registry exploration when a captured vision is relevant to the current work
 4. DO NOT assume feedback meaning—ask clarifying questions if unclear
-5. DO NOT skip tests—comprehensive test coverage is non-negotiable
+5. DO NOT skip tests or write code before them—comprehensive test coverage is non-negotiable
 6. DO NOT ignore existing codebase patterns—follow established conventions
 7. DO NOT skip reading context files—always review PRD, SDD, sprint.md
 8. DO link implementations to source discussions if integration context requires
