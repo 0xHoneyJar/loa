@@ -80,7 +80,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"$(git rev-parse --show-toplevel)\"/.claude/hooks/hook-guard.sh \"$(git rev-parse --show-toplevel)\"/.claude/hooks/safety/block-destructive-bash.sh"
+            "command": "\"$(git rev-parse --show-toplevel)\"/.claude/hooks/hook-guard.sh \"$(git rev-parse --show-toplevel)\"/.claude/hooks/safety/block-destructive-bash.sh",
+            "onFailure": "block"
           },
           {
             "type": "command",
@@ -118,7 +119,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"$(git rev-parse --show-toplevel)\"/.claude/hooks/hook-guard.sh \"$(git rev-parse --show-toplevel)\"/.claude/hooks/safety/adversarial-review-gate.sh"
+            "command": "\"$(git rev-parse --show-toplevel)\"/.claude/hooks/hook-guard.sh \"$(git rev-parse --show-toplevel)\"/.claude/hooks/safety/adversarial-review-gate.sh",
+            "onFailure": "block"
           }
         ]
       },
