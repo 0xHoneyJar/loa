@@ -2,6 +2,8 @@
 name: flatline-knowledge
 description: Query Flatline protocol knowledge base via NotebookLM integration
 role: review
+context: fork
+background: false
 allowed-tools: Read, Grep, Glob
 disallowed-tools:
   - Write
