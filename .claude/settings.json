@@ -1,4 +1,7 @@
 {
+  "env": {
+    "CLAUDE_CODE_DISABLE_SHIP": "1"
+  },
   "spinnerVerbs": {
     "mode": "append",
     "verbs": [

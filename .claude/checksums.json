@@ -1463,7 +1463,7 @@
     ".claude/security-packs/docker.yaml": "3e3261adc49b177290edf7d2fc6e8a7656e726020cf59c9e551c806f40e0d497",
     ".claude/security-packs/kubernetes.yaml": "6bccb5b3b26950e7799b4339e58eb968d36febffbb123bc3f433f921eab787e2",
     ".claude/security-packs/terraform.yaml": "9d57c8378600e2ebe1df4cea7b8bbc8ddf95411a11154e99b2122d17073db970",
-    ".claude/settings.json": "a37f8fabddb683a326168e916eb2c5eab5ee8c31bd986765253fb2e1384b7fcf",
+    ".claude/settings.json": "96697c1624ff5748d2c35fab80127a4ecaa5fa064c1f78f5c804b43d9e4f1e57",
     ".claude/skills/auditing-security/SKILL.md": "599557b8faa5e5c6d38cd9d8b5bbac775352f089e0bc39e8df39de68922f50ce",
     ".claude/skills/auditing-security/index.yaml": "2f35e75f185aeef3d506f2e40ccf25c1b47fe554972ba26c0b3200e3730afb8c",
     ".claude/skills/auditing-security/resources/ADVERSARIAL-REVIEW.md": "1f17544e705820e70b24f2c89d89c10723fc14d7cd67075431a6638477901d8f",
