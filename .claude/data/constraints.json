@@ -783,9 +783,9 @@
       "name": "no_skip_tests",
       "category": "guardrails",
       "rule_type": "NEVER",
-      "text": "skip tests—comprehensive test coverage is non-negotiable",
+      "text": "skip tests or write code before them—comprehensive test coverage is non-negotiable",
       "text_variants": {
-        "skill-md": "DO NOT skip tests—comprehensive test coverage is non-negotiable"
+        "skill-md": "DO NOT skip tests or write code before them—comprehensive test coverage is non-negotiable"
       },
       "why": "Untested code cannot be validated by review/audit gates and risks production regressions",
       "order": 3,
