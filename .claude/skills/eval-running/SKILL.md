@@ -2,6 +2,8 @@
 name: eval
 description: Run evaluation suites against the Loa framework
 role: review
+context: fork
+background: false
 allowed-tools: Read, Grep, Glob, Bash(evals/harness/*), Bash(bats tests/*)
 disallowed-tools:
   - Write
